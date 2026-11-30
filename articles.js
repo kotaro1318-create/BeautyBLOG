@@ -1125,6 +1125,17 @@ const ARTICLES = [
       { label: "『美容皮膚Q&A』(川田暁)" },
       { label: "『あたらしい美容皮膚科学』(日本美容皮膚科学会)" }
     ]
+  },
+  {
+    title: "紫外線より多い?太陽光の半分以上を占める「赤外線」、肌老化への影響は量次第という話",
+    date: "2026-11-30",
+    conclusion: "太陽光が肌に届くエネルギーのうち赤外線は紫外線よりずっと多い割合を占め、真皮まで届くとされていますが、肌老化を進めるか抑えるかは照射量によって結論が分かれており「赤外線=悪者」と単純には言えないようです。",
+    body: "紫外線対策は徹底していても、「赤外線」まで意識している人は少ないかもしれません。ところが美容皮膚科学の資料によると、太陽光が肌に到達するエネルギーの内訳は紫外線が7%、可視光線が39%なのに対し、赤外線は54%と実は一番多いのだそうです。中でも近赤外線と呼ばれる波長は、その半分以上が真皮や皮下組織まで届くとされ、表皮中心に効く紫外線とはそもそも影響する層が違うといわれています。この近赤外線、研究によって評価が分かれているのも特徴です。一部の報告では、コラーゲンを分解する酵素の産生を促したり肌の抗酸化力を下げたりして老化を進めると指摘される一方、別の報告では傷の治りを早めたり、熱ショック蛋白質を介してコラーゲン生成を助けたりすると紹介されています。この違いを生んでいるのが「量」で、老化を進めると報告した実験の多くは、老化を抑えると報告した実験よりもかなり強いエネルギーを使っていたそうです。実際の真夏の屋外での近赤外線の強さは、実験で老化が進んだとされる条件よりかなり低いとも言われています。紫外線だけに気を配っていても、炎天下に長時間いれば赤外線の影響も無視できない、という視点は覚えておいて損はなさそうです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:太陽光が肌に届くエネルギーの内訳(イメージ)</p>\n        <div class=\"viz-bars\">\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">紫外線</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:7%\"></div></div>\n            <span class=\"bar-value\">7%</span>\n          </div>\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">可視光線</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:39%\"></div></div>\n            <span class=\"bar-value\">39%</span>\n          </div>\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">赤外線</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:54%\"></div></div>\n            <span class=\"bar-value\">54%</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『MB Derma No.262 再考!美容皮膚診療』</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:近赤外線と肌老化、評価が分かれる理由</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">真皮まで到達</span>\n            <span class=\"stat-label\">近赤外線の多くは表皮を越え真皮・皮下組織まで届くとされる</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">結論は「量」で変わる</span>\n            <span class=\"stat-label\">老化を進めるとした実験は、老化を抑えるとした実験より強いエネルギーを使う傾向</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">治療にも応用</span>\n            <span class=\"stat-label\">熱ショック蛋白質誘導によるコラーゲン生成促進として美容医療機器にも利用される</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『美容の科学』(日本コスメティック協会)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『MB Derma No.262 再考!美容皮膚診療』" },
+      { label: "『美容の科学』(日本コスメティック協会)" }
+    ]
   }
 ];
 
