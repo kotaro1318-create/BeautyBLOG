@@ -1136,6 +1136,17 @@ const ARTICLES = [
       { label: "『MB Derma No.262 再考!美容皮膚診療』" },
       { label: "『美容の科学』(日本コスメティック協会)" }
     ]
+  },
+  {
+    title: "急な減量で顔がこける?「Ozempic Face」とGLP-1時代の美容医療事情",
+    date: "2026-12-01",
+    conclusion: "GLP-1受容体作動薬による急激な減量をきっかけに頬や顔の脂肪が減り、肌のたるみや老け見えが目立ちやすくなる現象が「Ozempic Face」として報告されており、米国の形成外科医の多くがこうした相談の増加を実感しているようです。",
+    body: "肥満治療薬として急速に広まったGLP-1受容体作動薬。体重が減る一方で、近年「Ozempic Face(オゼンピック・フェイス)」という言葉がメディアで取り上げられるようになりました。これは急激な減量によって頬や顔まわりの脂肪が失われ、肌のたるみやしわ、ほうれい線が目立ちやすくなる現象を指すようです。米国形成外科学会(ASPS)の2025年の会員調査では、GLP-1薬剤の使用に関連した相談を受けたと答えた会員外科医が82%にのぼったと報告されており、頬のボリューム低下や皮下組織のゆるみを訴える患者が増えている様子がうかがえます。もっとも、学術誌『Aesthetic Surgery Journal』に掲載された総説では、こうした変化を単純に「脂肪が減ったから老けた」という説明だけでは捉えきれないとも指摘されています。GLP-1受容体作動薬は脂肪組織そのものの働き方に影響を与え、代謝やホルモンを介した複数の経路で老化を後押ししている可能性があるという見方で、まだ研究の初期段階(根拠レベルは低め)とされているようです。顔の脂肪移植や引き上げ系の施術への関心が高まっているのも、こうした変化への対応の一環のようです。体重の数字だけでなく顔の脂肪・ハリの変化にも目を向けておくと、減量後の見え方のギャップに備えやすくなるかもしれません。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:GLP-1薬剤と顔の変化をめぐる数字</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">82%</span>\n            <span class=\"stat-label\">2025年、GLP-1薬剤の使用に関連した相談を受けたと回答した米国形成外科学会(ASPS)会員外科医の割合</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">根拠レベルは低め</span>\n            <span class=\"stat-label\">Aesthetic Surgery Journal掲載の総説における位置づけ(メカニズムはまだ研究段階のナラティブレビュー)</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:American Society of Plastic Surgeons「The GLP-1 Effect: From Body to Face and What Happens Next」</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:「Ozempic Face」として指摘される主な変化</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>変化</th><th>指摘されている内容</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>頬のボリューム低下</td><td>頬の皮下脂肪が減り、こけた印象になりやすい</td></tr>\n              <tr><td>肌のたるみ</td><td>脂肪が支えていた皮膚が余り、たるみとして現れやすい</td></tr>\n              <tr><td>ほうれい線・しわの目立ち</td><td>ボリューム低下により溝状のしわが強調されやすい</td></tr>\n              <tr><td>脂肪組織そのものの変化</td><td>単純な脂肪減少以外に、代謝・ホルモン経路の影響も指摘される</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:Aesthetic Surgery Journal「Decoding the Implications of Glucagon-Like Peptide-1 Receptor Agonists on Accelerated Facial and Skin Aging」</p>\n      </div>\n    ",
+    sources: [
+      { label: "American Society of Plastic Surgeons (ASPS)「The GLP-1 Effect: From Body to Face and What Happens Next」", url: "https://www.plasticsurgery.org/news/articles/the-glp-1-effect-from-body-to-face-and-what-happens-next" },
+      { label: "Aesthetic Surgery Journal「Decoding the Implications of Glucagon-Like Peptide-1 Receptor Agonists on Accelerated Facial and Skin Aging」(Ridha et al., 2024)", url: "https://academic.oup.com/asj/article/44/11/NP809/7687729" }
+    ]
   }
 ];
 
