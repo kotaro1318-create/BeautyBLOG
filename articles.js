@@ -1147,6 +1147,17 @@ const ARTICLES = [
       { label: "American Society of Plastic Surgeons (ASPS)「The GLP-1 Effect: From Body to Face and What Happens Next」", url: "https://www.plasticsurgery.org/news/articles/the-glp-1-effect-from-body-to-face-and-what-happens-next" },
       { label: "Aesthetic Surgery Journal「Decoding the Implications of Glucagon-Like Peptide-1 Receptor Agonists on Accelerated Facial and Skin Aging」(Ridha et al., 2024)", url: "https://academic.oup.com/asj/article/44/11/NP809/7687729" }
     ]
+  },
+  {
+    title: "乳液とクリーム、結局どっちを使えばいい?分かれ道は「油分の量」でした",
+    date: "2026-12-03",
+    conclusion: "乳液とクリームの違いは主に油性成分の配合比率にあり、乾燥の度合いや季節に合わせて使い分けることで保湿効果を引き出しやすくなると考えられます。",
+    body: "化粧水のあとは乳液、それともクリーム?「とりあえず両方」という人も多いかもしれませんが、実はこの2つ、役割も成分バランスもかなり違うようです。一般的に乳液は油性成分が全体の約10〜20%、クリームは約30〜50%を占めるとされ、油分の量そのものが「軽さ」と「うるおいキープ力」の差を生んでいます。肌表面に水分と油分の層をつくって蒸発を防ぐ「蓋」の役割は乳液・クリームどちらも共通ですが、油分が多いクリームほど蓋としての密閉力が高く、乾燥が強い季節や部位ほどクリームが向くと言われています。さらに見落とされがちなのが、油分の層には肌表面の温度を保つ働きもあるという点。皮膚表面の水分が蒸発するときには気化熱で肌温度が下がりますが、油分がそれを防ぐことで温度低下を抑えられるとされています。皮膚温が高いほど血液循環が活発になりやすいため、保湿は乾燥対策だけでなくエイジングケアの観点でも意味があるという見方もあるようです。「乳液だけで十分」「クリームは重い」と決めつけず、季節や肌の乾燥度に合わせて油分量を使い分けてみるとよさそうです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:乳液とクリームの油性成分の目安</p>\n        <div class=\"viz-bars\">\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">乳液</span>\n            <span class=\"bar-track\"><span class=\"bar-fill\" style=\"width:30%\"></span></span>\n            <span class=\"bar-value\">約10〜20%</span>\n          </div>\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">クリーム</span>\n            <span class=\"bar-track\"><span class=\"bar-fill\" style=\"width:80%\"></span></span>\n            <span class=\"bar-value\">約30〜50%</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『コスメの教科書』(日本化粧品検定協会)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:乳液・クリームの役割の違い</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>項目</th><th>乳液</th><th>クリーム</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>油性成分の目安</td><td>約10〜20%</td><td>約30〜50%</td></tr>\n              <tr><td>テクスチャー</td><td>軽い・なじみやすい</td><td>密閉力が高い・しっかり</td></tr>\n              <tr><td>向いている場面</td><td>通常の保湿・さっぱり仕立て</td><td>乾燥が強い季節・部位</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『美容のヒフ科学』(安田利顕)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『コスメの教科書』(日本化粧品検定協会)" },
+      { label: "『美容のヒフ科学』(安田利顕)" }
+    ]
   }
 ];
 
