@@ -1169,6 +1169,17 @@ const ARTICLES = [
       { label: "『美容皮膚Q&A』(川田暁 編著)" },
       { label: "『あたらしい美容皮膚科学』(日本美容皮膚科学会)" }
     ]
+  },
+  {
+    title: "美容液の成分、肌の奥まで届いてる?「経皮吸収」には実は2つの通り道があるという話",
+    date: "2026-12-05",
+    conclusion: "肌の有効成分は角層を通る経路と毛穴・汗の出口を通る経路の2つから吸収され、油に溶けやすい性質を持つ成分ほど角層を通過しやすいと考えられています。",
+    body: "「高い美容液なら成分がちゃんと肌の奥まで届くはず」と思いがちですが、そもそも成分が肌に入っていく道筋は大きく2つしかないと考えられています。ひとつは角層という薄い壁を通り抜ける「経表皮経路」。もうひとつは毛穴や汗の出口を通り抜ける「経皮付属器経路」で、こちらは角層のバリアがきちんと機能していても通れてしまうのが特徴です。ただしどちらの道を通るにしても、肌が通しやすいのは水に溶ける成分より油に溶ける成分だと言われています。副腎皮質ホルモンや性ホルモン、ビタミンA・D・E・Kのような脂溶性の物質は角層の脂質となじみやすく、比較的スムーズに吸収されると報告されています。一方でビタミンCのような水溶性の成分は、そのままの形では通りにくいとされているため、処方上の工夫として脂肪酸を結合させ油に溶けやすい形(エステル化)に変え、吸収を助けるテクニックが使われることがあります。パルミチン酸レチノールやビタミンC誘導体のような名前の成分を見かけたら、まさに「油に溶けやすくして届けやすくする」工夫の結果かもしれません。イオン導入のような電気の力を使う技術も、この自然な吸収の弱点をあえて補う手段のひとつと言えそうです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:経皮吸収の2つの経路</p>\n        <div class=\"viz-diagram-wrap\">\n          <svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"角層を直接通り抜ける経表皮経路と、毛穴や汗孔を通り抜ける経皮付属器経路という2つの吸収ルートを示す図\">\n            <rect x=\"20\" y=\"30\" width=\"260\" height=\"140\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n            <text x=\"150\" y=\"55\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">経表皮経路</text>\n            <text x=\"150\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.75\">角層を直接通り抜ける</text>\n            <text x=\"150\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">バリア機能の影響を受けやすい</text>\n            <rect x=\"320\" y=\"30\" width=\"260\" height=\"140\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n            <text x=\"450\" y=\"55\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\">経皮付属器経路</text>\n            <text x=\"450\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.75\">毛穴・汗の出口を通り抜ける</text>\n            <text x=\"450\" y=\"112\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">角層のバリアが健在でも</text>\n            <text x=\"450\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">通過できるのが特徴</text>\n          </svg>\n        </div>\n        <p class=\"viz-note\">出典:『美容のヒフ科学』(安田利顕)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:成分の溶けやすさと吸収のされやすさ</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>タイプ</th><th>代表例</th><th>吸収のされやすさ</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>脂溶性成分</td><td>副腎皮質ホルモン・性ホルモン・ビタミンA・D・E・K</td><td>角層の脂質になじみ吸収されやすい</td></tr>\n              <tr><td>水溶性成分(未加工)</td><td>ビタミンCなど</td><td>そのままでは通過しにくい</td></tr>\n              <tr><td>エステル化した水溶性成分</td><td>パルミチン酸レチノール・ビタミンC誘導体など</td><td>脂溶性に近づけて吸収を補助</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『美容の科学』(日本コスメティック協会)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『美容のヒフ科学』(安田利顕)" },
+      { label: "『美容の科学』(日本コスメティック協会)" }
+    ]
   }
 ];
 
