@@ -1202,6 +1202,17 @@ const ARTICLES = [
       { label: "『美容の科学』(日本コスメティック協会)" },
       { label: "『美容皮膚医学BEAUTY 第41号』特集:スキンケア" }
     ]
+  },
+  {
+    title: "石鹸で洗うと肌が荒れる?実は肌には「元に戻す力」が備わっているという話",
+    date: "2026-12-08",
+    conclusion: "健康な肌には洗浄で一時的にアルカリ性へ傾いたpHを自力で弱酸性へ戻す「アルカリ中和能」という仕組みが備わっており、正しい洗い方をしていれば石鹸そのものが肌荒れの主因になりにくいと考えられています。",
+    body: "「石鹸は肌に悪い」「弱酸性じゃないと荒れる」というイメージ、持っている人も多いのではないでしょうか。たしかに健康な肌の表面は皮脂膜によって弱酸性(pH4.5〜6.0程度)に保たれていて、皮脂の多い部位ほど数値が低く、1日のうちでも深夜は高め・正午は低めと変動しているそうです。一方で一般的な石鹸はpH9〜10前後のアルカリ性。これだけ聞くと「洗うたびに肌が荒れそう」と思えますが、健康な肌には洗浄で一時的にアルカリへ傾いたpHを自力で元の弱酸性に戻す「アルカリ中和能」という仕組みが備わっていて、pH11相当の強いアルカリ液を垂らしても15分程度で元のpHに回復すると報告されています。さらに洗顔で一度洗い流された皮脂膜も、1時間で半分、4時間でほぼ完全に再生するそうです。つまり石鹸そのものより、ゴシゴシこする摩擦や洗いすぎでバリアや中和能のほうを追い込んでしまうことが肌荒れの引き金になりやすいのかもしれません。洗うときは泡でなでるように、すすぎはこすらず丁寧に――という基本が、科学的にも理にかなっているようです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:肌と石鹸、pHの違い(0〜14のスケール)</p>\n        <div class=\"viz-bars\">\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">健康な肌(弱酸性)</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:36%\"></div></div>\n            <span class=\"bar-value\">pH 4.5〜6.0</span>\n          </div>\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">一般的な石鹸</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:68%\"></div></div>\n            <span class=\"bar-value\">pH 9〜10前後</span>\n          </div>\n          <div class=\"bar-row\">\n            <span class=\"bar-label\">実験で使われた強アルカリ液</span>\n            <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:79%\"></div></div>\n            <span class=\"bar-value\">pH 11</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『美容のヒフ科学』(安田利顕)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:肌が自力で回復するスピード</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">約15分</span>\n            <span class=\"stat-label\">pH11の強アルカリ液でも元の肌pHに戻るまでの目安</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">1時間で50%</span>\n            <span class=\"stat-label\">洗い流された皮脂膜が再生する割合</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">4時間でほぼ完全</span>\n            <span class=\"stat-label\">皮脂膜が再生しきるまでの目安の時間</span>\n          </div>\n        </div>\n      </div>\n    ",
+    sources: [
+      { label: "『美容のヒフ科学』(安田利顕)" },
+      { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子)" }
+    ]
   }
 ];
 
