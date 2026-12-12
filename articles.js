@@ -1354,6 +1354,76 @@ const ARTICLES = [
       { label: "『MB Derma No.262 再考!美容皮膚診療』" },
       { label: "『美容の科学』(日本コスメティック協会)" }
     ]
+  },
+  {
+    title: "その赤ら顔、実は「酒皶」かも。悪化因子の1位は紫外線じゃなかったという報告",
+    date: "2026-12-12",
+    conclusion: "慢性的な赤ら顔「酒皶」を悪化させる要因は紫外線だけでなく心理的ストレスや気温・アルコールなど生活全般に広がっており、刺激を避けるスキンケアと医師による薬物治療を組み合わせることがすすめられています。",
+    body: "「ずっと頬が赤い」「温度差でほてりやすい」という状態、乾燥や血行の問題だと思われがちですが、医学的には「酒皶(しゅさ)」という慢性の炎症性皮膚疾患が隠れていることがあるようです。見た目によって、ほてりと赤みが目立つ「紅斑毛細血管拡張型」、ニキビに似た丘疹・膿疱が出る「丘疹膿疱型」、鼻が腫れてくる「鼻瘤」、目の充血を伴う「眼型」の4タイプに分類されると報告されています。悪化させる要因として挙げられているのが、日光曝露、心理ストレス、高気温、風、激しい運動、アルコール、熱い風呂など。紫外線対策さえしていれば大丈夫、というわけではなく、ストレスや気温の影響も同じくらい大きいという点は意外かもしれません。治療は薬物療法・スキンケア・患者教育の3本柱で、丘疹膿疱型には2022年に保険適用となったメトロニダゾール外用などが使われます。日常のケアとしては、洗顔後にタオルでこすらず水分を拭き取り、10〜30分置いてから保湿するとバリア機能への負担が少ないとされ、紫外線対策とあわせて続けることがすすめられています。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:酒皶を悪化させる要因(報告された割合)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">日光曝露</span>
+            <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+            <span class="bar-value">81%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">心理ストレス</span>
+            <span class="bar-track"><span class="bar-fill" style="width:98%"></span></span>
+            <span class="bar-value">79%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">高気温</span>
+            <span class="bar-track"><span class="bar-fill" style="width:93%"></span></span>
+            <span class="bar-value">75%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">風</span>
+            <span class="bar-track"><span class="bar-fill" style="width:70%"></span></span>
+            <span class="bar-value">57%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">激しい運動</span>
+            <span class="bar-track"><span class="bar-fill" style="width:69%"></span></span>
+            <span class="bar-value">56%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">アルコール</span>
+            <span class="bar-track"><span class="bar-fill" style="width:64%"></span></span>
+            <span class="bar-value">52%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">熱い風呂</span>
+            <span class="bar-track"><span class="bar-fill" style="width:63%"></span></span>
+            <span class="bar-value">51%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:『美容皮膚医学BEAUTY 第41号』特集:スキンケア</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">表:酒皶の4つの病型</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>病型</th><th>主な特徴</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>紅斑毛細血管拡張型</td><td>顔面中心の紅斑とほてり感(いわゆる「赤ら顔」)</td></tr>
+              <tr><td>丘疹膿疱型</td><td>ニキビに似た丘疹・膿疱を伴うが、面皰(コメド)はない</td></tr>
+              <tr><td>鼻瘤</td><td>鼻部を中心とした腫瘤形成</td></tr>
+              <tr><td>眼型</td><td>眼瞼・眼球結膜の充血や炎症を伴う</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:『美容皮膚Q&A』(川田暁編著)</p>
+      </div>
+    `,
+    sources: [
+      { label: "『美容皮膚医学BEAUTY 第41号』特集:スキンケア" },
+      { label: "『美容皮膚Q&A』(川田暁編著)" }
+    ]
   }
 ];
 
