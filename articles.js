@@ -1618,6 +1618,62 @@ const ARTICLES = [
       { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子)" },
       { label: "『コスメの教科書』(日本化粧品検定協会)" }
     ]
+  },
+  {
+    title: "シートマスク、のせっぱなしは逆効果?「3〜5分」が分かれ目になる理由",
+    date: "2026-12-17",
+    conclusion: "シートマスクは推奨時間を過ぎてのせ続けると今度はマスク側が肌の水分を吸い取ってしまうため、乾いてくる前に外すのが保湿効果を活かすコツとされています。",
+    body: "「どうせなら長くのせたほうが効果があるはず」—シートマスクをテレビを見ながら30分、気づけば1時間なんて経験、意外と多いのではないでしょうか。でも美容の専門知識としては、これはあまりおすすめできない使い方なのだそうです。シートマスクは美容液をたっぷり含ませた布を肌に密着させることで、角層に水分や美容成分を一気に届ける仕組みになっています。ただしシート自体の水分は時間とともに蒸発していき、マスクの表面が乾き始めると、今度は逆に肌の水分がシート側へと引き戻されてしまうといわれています。つまり「つけっぱなし」は保湿どころか、乾燥を招く行為になりかねないということです。目安とされているのは3〜5分ほど。商品ごとに推奨時間が記載されている場合はそちらを優先し、記載がなければシートがまだしっとり水分を含んでいるうちに外すのがポイントになります。また、赤みやヒリつき、日焼け後のほてりがあるときは、刺激になりやすいためシートマスク自体を一旦お休みするのが無難とされています。毎日使うこと自体は基本的に問題ないとされていますが、「長くのせるほど得」という思い込みだけは見直してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:シートマスクの水分量、時間でこう変わる(イメージ)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">0〜3分</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+            <span class="bar-value">肌へ水分・美容成分を供給</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">3〜5分</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 70%;"></div></div>
+            <span class="bar-value">そろそろ外すサイン</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">10分以上</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 35%;"></div></div>
+            <span class="bar-value">シートが乾き始め逆効果の恐れ</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">30分以上</span>
+            <div class="bar-track"><div class="bar-fill" style="width: 10%;"></div></div>
+            <span class="bar-value">肌の水分がシート側へ逆戻り</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:『コスメの教科書』(日本化粧品検定協会)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:シートマスク、使うときの3つの目安</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">3〜5分</span>
+            <span class="stat-label">乾く前に外すのが基本</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">毎日OK</span>
+            <span class="stat-label">ただし商品指定の頻度があれば優先</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">赤み・ほてり時は中止</span>
+            <span class="stat-label">刺激になりやすいため一旦お休み</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:『やさしく伝えるスキンケア実践ガイド』(野村有子)</p>
+      </div>
+    `,
+    sources: [
+      { label: "『コスメの教科書』(日本化粧品検定協会)" },
+      { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子)" }
+    ]
   }
 ];
 
