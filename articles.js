@@ -1674,6 +1674,61 @@ const ARTICLES = [
       { label: "『コスメの教科書』(日本化粧品検定協会)" },
       { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子)" }
     ]
+  },
+  {
+    title: "パーマはなぜ固まる?「S-S結合」をいったん切って結び直す、意外と本格的な化学反応",
+    date: "2026-12-18",
+    conclusion: "パーマは熱だけで髪型を変えているのではなく、髪の内部にある「S-S結合」という分子のつながりを薬剤でいったん切り、新しい形のまま結び直すことでカールを固定しているとされています。",
+    body: "パーマをかけるとどうしてあんなに長くウェーブが保てるのか、不思議に思ったことはありませんか。実は仕組みの主役は、髪の主成分であるケラチンというタンパク質の内部にある「S-S結合(ジスルフィド結合)」という分子のつながりだそうです。パーマ液の1剤(還元剤)にはチオグリコール酸やシステインといった成分が使われていて、これが髪内部のS-S結合を一時的に切断します。結合がゆるんだ髪をロッドに巻いてカールの形を作ったあと、2剤(酸化剤。過酸化水素や臭素酸カリウムなど)を塗ると、切れていたS-S結合が今度は新しい位置どうしで結び直されるとされています。つまりパーマとは、髪の内部構造をいったんバラしてから形を変えて再び固める、かなり本格的な化学反応だったわけです。この技術の歴史は意外と古く、1905年にドイツの美容師チャールズ・ネスラーが電熱を使う方法を考案したのが最初とされ、1940年に米国で常温でもかけられる「コールドパーマ」が発明されたことで、今のような薬剤中心のやり方に近づいていったといわれています。髪への負担が気になる方は、1剤と2剤がそれぞれ別の役割を持つ薬剤だと知っておくと、施術後のケアのイメージも変わるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">表:パーマ液1剤・2剤の役割の違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>薬剤</th><th>主な成分</th><th>役割</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1剤(還元剤)</td><td>チオグリコール酸・システインなど</td><td>S-S結合を切断してゆるめる</td></tr>
+              <tr><td>2剤(酸化剤)</td><td>過酸化水素・臭素酸カリウムなど</td><td>新しい形でS-S結合を結び直す</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:『美容の科学』(日本コスメティック協会)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:パーマがかかるまでの3ステップ</p>
+        <div class="viz-diagram-wrap">
+          <svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1剤でS-S結合を切断し、ロッドで形を作り、2剤で新しい位置に結び直すという3段階の工程を示す図">
+            <rect x="15" y="30" width="175" height="150" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+            <text x="102" y="55" text-anchor="middle" font-size="14" fill="currentColor">①1剤を塗布</text>
+            <text x="102" y="90" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">S-S結合を</text>
+            <text x="102" y="108" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">一時的に切断</text>
+            <text x="102" y="150" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">結合がゆるみ</text>
+            <text x="102" y="166" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">自由な形に</text>
+            <text x="212" y="112" text-anchor="middle" font-size="20" fill="currentColor">→</text>
+            <rect x="230" y="30" width="175" height="150" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+            <text x="317" y="55" text-anchor="middle" font-size="14" fill="currentColor">②ロッドに巻く</text>
+            <text x="317" y="90" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">ゆるんだ髪を</text>
+            <text x="317" y="108" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">カールの形に固定</text>
+            <text x="317" y="150" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">まだ結合は</text>
+            <text x="317" y="166" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">元に戻せる状態</text>
+            <text x="427" y="112" text-anchor="middle" font-size="20" fill="currentColor">→</text>
+            <rect x="445" y="30" width="155" height="150" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+            <text x="522" y="55" text-anchor="middle" font-size="14" fill="currentColor">③2剤を塗布</text>
+            <text x="522" y="90" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">新しい位置で</text>
+            <text x="522" y="108" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">S-S結合を再形成</text>
+            <text x="522" y="150" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">カールの形が</text>
+            <text x="522" y="166" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">固定される</text>
+          </svg>
+        </div>
+        <p class="viz-note">出典:『美容の科学』(日本コスメティック協会)</p>
+      </div>
+    `,
+    sources: [
+      { label: "『美容の科学』(日本コスメティック協会)" },
+      { label: "『コスメの教科書』(日本化粧品検定協会)" }
+    ]
   }
 ];
 
