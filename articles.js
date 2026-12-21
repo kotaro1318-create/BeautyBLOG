@@ -1813,6 +1813,58 @@ const ARTICLES = [
       { label: "『美容の科学』(日本コスメティック協会)" },
       { label: "『美容のヒフ科学』(安田利顕)" }
     ]
+  },
+  {
+    title: "日焼け止めの「紫外線吸収剤」と「紫外線散乱剤」、仕組みから見るとこんなに違いました",
+    date: "2026-12-21",
+    conclusion: "紫外線吸収剤は紫外線を化学反応で熱に変えて逃がし、紫外線散乱剤は微粒子で紫外線を物理的に跳ね返すという、まったく異なる仕組みで肌を守っていると説明されています。",
+    body: "日焼け止めを選ぶとき、「ノンケミカル」という表示をなんとなく肌に優しそうという理由で選んでいませんか。実はこの「ケミカル」「ノンケミカル」という呼び方、紫外線から肌を守る仕組みそのものの違いを指しているようです。ケミカル処方に使われる「紫外線吸収剤」は、紫外線のエネルギーを分子がいったん吸収し、化学反応を経て熱などに変えて逃がす仕組みだと説明されています。代表例として、UVBを主に吸収するパラメトキシケイ皮酸2-エチルヘキシルや、UVAを主に吸収する4-tert-ブチル-4′-メトキシジベンゾイルメタンなどが挙げられます。効果が高く白浮きしにくい一方、化学反応を経る過程で肌がかぶれたり荒れたりしやすいという指摘もあり、敏感肌や皮膚に疾患がある人には吸収剤を使わない「ノンケミカル」タイプが勧められているそうです。そのノンケミカル処方で使われるのが「紫外線散乱剤」で、酸化チタンや酸化亜鉛といった微粒子を肌表面に乗せ、紫外線を物理的に反射・散乱させて防ぐ仕組みとされています。化学反応を起こさない分刺激は少ないとされますが、粒子が肌に乗るぶん白浮きしやすいのが悩みどころ。どちらが優れているというより、肌質や使用感の好みに合わせて選ぶとよさそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">表:紫外線吸収剤と紫外線散乱剤の違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th></th><th>紫外線吸収剤(ケミカル)</th><th>紫外線散乱剤(ノンケミカル)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>仕組み</td><td>紫外線を吸収し化学反応で熱に変換</td><td>微粒子が紫外線を物理的に反射・散乱</td></tr>
+              <tr><td>代表成分</td><td>パラメトキシケイ皮酸2-エチルヘキシルなど</td><td>酸化チタン・酸化亜鉛</td></tr>
+              <tr><td>白浮き</td><td>しにくい</td><td>しやすい</td></tr>
+              <tr><td>肌への相性</td><td>敏感肌はかぶれに注意</td><td>敏感肌向きとされる</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:『美容の科学』(日本コスメティック協会)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:紫外線を防ぐ2つの仕組み</p>
+        <div class="viz-diagram-wrap">
+          <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="紫外線吸収剤は紫外線を吸収して熱に変えて逃がし、紫外線散乱剤は紫外線を表面で反射・散乱させることを示す図">
+            <rect x="20" y="30" width="260" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+            <text x="150" y="55" text-anchor="middle" font-size="15" fill="currentColor">紫外線吸収剤</text>
+            <line x1="60" y1="90" x2="140" y2="90" stroke="currentColor" stroke-width="3"/>
+            <path d="M130,83 L140,90 L130,97" fill="none" stroke="currentColor" stroke-width="3"/>
+            <circle cx="150" cy="90" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+            <text x="150" y="120" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">分子が吸収し熱に変換</text>
+            <text x="150" y="150" text-anchor="middle" font-size="13" fill="currentColor">化学反応で紫外線を処理</text>
+            <rect x="320" y="30" width="260" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+            <text x="450" y="55" text-anchor="middle" font-size="15" fill="currentColor">紫外線散乱剤</text>
+            <line x1="360" y1="90" x2="430" y2="90" stroke="currentColor" stroke-width="3"/>
+            <path d="M422,83 L430,90 L422,97" fill="none" stroke="currentColor" stroke-width="3"/>
+            <line x1="430" y1="90" x2="380" y2="60" stroke="currentColor" stroke-width="3" stroke-opacity="0.7"/>
+            <path d="M388,65 L380,60 L385,68" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.7"/>
+            <text x="450" y="120" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.75">微粒子の表面で反射・散乱</text>
+            <text x="450" y="150" text-anchor="middle" font-size="13" fill="currentColor">物理的に紫外線をはね返す</text>
+          </svg>
+        </div>
+        <p class="viz-note">出典:『やさしく伝えるスキンケア実践ガイド』(野村有子)</p>
+      </div>
+    `,
+    sources: [
+      { label: "『美容の科学』(日本コスメティック協会)" },
+      { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子)" }
+    ]
   }
 ];
 
