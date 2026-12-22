@@ -35,7 +35,7 @@ function renderArticleLi(article, index) {
 
   return `      <li class="article-item" data-open="false">
         <button class="article-toggle" aria-expanded="false">
-          <span class="num">${String(index + 1).padStart(2, "0")}</span>
+          <span class="num">${String(ARTICLES.length - index).padStart(2, "0")}</span>
           <span class="article-title-group">
             <span class="article-title">${article.title}</span>
             <span class="article-date">${formatDate(article.date)}</span>

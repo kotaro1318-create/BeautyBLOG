@@ -198,6 +198,7 @@ main {
 .article-toggle:focus-visible { outline: 2px solid var(--dawn); outline-offset: 4px; }
 
 .num {
+  min-width: 3ch; /* 3桁の番号でもタイトルの開始位置をそろえる */
   font-family: "Zen Old Mincho", serif;
   font-variant-numeric: tabular-nums;
   font-size: 14px;
