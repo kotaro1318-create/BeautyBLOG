@@ -1956,6 +1956,17 @@ const ARTICLES = [
       { label: "PubMed「Effect of wax epilation before hair removal with a long-pulsed alexandrite laser: a pilot study」", url: "https://pubmed.ncbi.nlm.nih.gov/12562338/" },
       { label: "ClinicalTrials.gov「Clinical Investigation of Safety and Effectiveness of Emerald IPL device」", url: "https://clinicaltrials.gov/study/NCT03945383" }
     ]
+  },
+  {
+    title: "肝斑は「こすらない」が治療の土台。美顔ローラーやシートマスクも悪化因子になるという話",
+    date: "2026-12-22",
+    conclusion: "肝斑は摩擦や刺激そのものが悪化因子になるため、薬で色を薄くする前に、洗顔やマッサージの「こすり方」を見直すことが治療の土台になると報告されています。",
+    body: "肝斑というと「レーザーで悪化するシミ」というイメージが強いかもしれませんが、実は日常のちょっとした摩擦も悪化因子になりうることはあまり知られていません。肝斑の病変部はもともと角層が薄くなっていて、皮膚から水分が逃げていく量(経表皮水分蒸散量)が周りの健康な肌より高いというデータがあります。さらに病変の下では血管が増えやすい状態になっていて、こすったり強く剥がしたりする刺激が加わると、その血管がさらに増え、色素沈着を後押ししてしまうと考えられています。つまり肝斑にとっての「犯人」は紫外線だけでなく、本人も気づいていない日々の摩擦も含まれているわけです。具体的には、美顔ローラーやマッサージ器でのゴリゴリしたケア、ゴシゴシ洗顔、コットンでの強い拭き取り、シートマスクやピールオフパックの頻用などが挙げられています。対策はいたってシンプルで、洗浄剤は手のひらで軽くなじませてすぐ洗い流す、化粧水や美容液は手のひらでそっと押さえるようになじませる、といった「触れるけどこすらない」スキンケアに切り替えること。トラネキサム酸やハイドロキノンなど「攻め」の治療を頑張る前に、まずは「守り」の摩擦レスなケアから見直してみると、治療の効果も底上げされるかもしれません。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:肝斑を悪化させやすい摩擦習慣と代わりの工夫</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>よくある摩擦習慣</th><th>代わりにできる工夫</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>ゴシゴシ洗顔・スクラブ洗顔料</td><td>泡や洗浄剤を手のひらでなじませ、すぐ洗い流す</td></tr>\n              <tr><td>コットンでの強い拭き取り</td><td>化粧水・美容液は手のひらで押さえるようになじませる</td></tr>\n              <tr><td>美顔ローラー・マッサージ器</td><td>肝斑がある間は使用を控えめにする</td></tr>\n              <tr><td>シートマスク・ピールオフパックの多用</td><td>頻度を控えめにし、はがす際も愛護的に</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『美容皮膚医学BEAUTY 第41号』特集:スキンケア</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:知っておきたいポイント</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">TEWL高め</span>\n            <span class=\"stat-label\">肝斑の病変部は経表皮水分蒸散量が周辺の健常部より高い傾向</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">血管増生</span>\n            <span class=\"stat-label\">摩擦や剥離が血管を増やし色素沈着を後押しすると考えられている</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">約2ヶ月</span>\n            <span class=\"stat-label\">紫外線対策を徹底した症例で色調改善がみられた期間の一例</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『美容皮膚医学BEAUTY 第41号』特集:スキンケア</p>\n      </div>\n    ",
+    sources: [
+      { label: "『美容皮膚医学BEAUTY 第41号』特集:スキンケア―攻めのケア,守りのケアを考える―" },
+      { label: "『美容皮膚Q&A』(川田暁 編著)" }
+    ]
   }
 ];
 
