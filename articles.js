@@ -1967,6 +1967,17 @@ const ARTICLES = [
       { label: "『美容皮膚医学BEAUTY 第41号』特集:スキンケア―攻めのケア,守りのケアを考える―" },
       { label: "『美容皮膚Q&A』(川田暁 編著)" }
     ]
+  },
+  {
+    title: "眉もリップも「黄金比」で描ける?メイクのプロが使う顔のバランスという物差し",
+    date: "2026-12-23",
+    conclusion: "メイクアップの世界には顔全体のバランスを測る「ゴールデンプロポーション」という目安があり、眉やリップラインに迷ったときの物差しとして役立つと考えられています。",
+    body: "「なんとなく」で眉やリップラインを描いていませんか?実はメイクアップの世界には昔から使われてきた、顔のバランスを測る目安があるそうです。理想とされる顔の輪郭は卵型で、生え際から眉頭、眉頭から鼻先、鼻先からあご先までの縦の長さが、それぞれ顔全体の縦幅のおよそ3分の1ずつに分かれるのが目安とされています。横方向では目の幅が顔の横幅のおよそ5分の1。口角の位置は黒目の内側を通る垂直線の延長線上にそろえるとバランスが良く見えるといわれ、上唇の山は鼻先とあご先を結んだ線のおよそ4分の1の位置、下唇の輪郭線はその中点あたりに置くと自然な立体感が出るとされています。眉にも目安があり、眉頭は小鼻の延長線よりやや内側、眉山は眉頭から眉尻までのおよそ3分の2の位置、眉尻は小鼻と目尻を結んだ延長線上に置くと顔全体の印象が整いやすいそうです。もちろんこれは絶対のルールではなく、あくまで「迷ったときの物差し」のひとつ。自分の顔の個性を活かしつつ、崩れたバランスを整えたいときの参考にしてみるとよさそうです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:顔を縦に3等分する「ゴールデンプロポーション」の目安</p>\n        <div class=\"viz-diagram-wrap\">\n          <svg viewBox=\"0 0 300 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"生え際から眉頭、眉頭から鼻先、鼻先からあご先までの縦の長さがそれぞれ顔の縦幅の3分の1ずつになることを示す図\">\n            <ellipse cx=\"150\" cy=\"170\" rx=\"95\" ry=\"130\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-width=\"2\"/>\n            <line x1=\"40\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-dasharray=\"4 4\"/>\n            <line x1=\"40\" y1=\"170\" x2=\"260\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-dasharray=\"4 4\"/>\n            <line x1=\"40\" y1=\"240\" x2=\"260\" y2=\"240\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-dasharray=\"4 4\"/>\n            <text x=\"150\" y=\"55\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">生え際</text>\n            <text x=\"150\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.75\">1/3:生え際〜眉頭</text>\n            <text x=\"150\" y=\"135\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">眉頭</text>\n            <text x=\"150\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.75\">1/3:眉頭〜鼻先</text>\n            <text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">鼻先</text>\n            <text x=\"150\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.75\">1/3:鼻先〜あご先</text>\n            <text x=\"150\" y=\"258\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">あご先</text>\n          </svg>\n        </div>\n        <p class=\"viz-note\">出典:『コスメの教科書』(日本化粧品検定協会)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:メイクのプロが使う顔パーツの位置の目安</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>パーツ</th><th>バランスの目安</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>目の幅</td><td>顔の横幅のおよそ5分の1</td></tr>\n              <tr><td>口角</td><td>黒目内側を通る垂直線の延長線上</td></tr>\n              <tr><td>上唇の山</td><td>鼻先〜あご先の線のおよそ4分の1の位置</td></tr>\n              <tr><td>眉頭</td><td>小鼻の延長線よりやや内側</td></tr>\n              <tr><td>眉山</td><td>眉頭〜眉尻のおよそ3分の2の位置</td></tr>\n              <tr><td>眉尻</td><td>小鼻と目尻を結ぶ延長線上</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『コスメの教科書』(日本化粧品検定協会)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『コスメの教科書』(日本化粧品検定協会)" },
+      { label: "『美容の科学』(日本コスメティック協会)" }
+    ]
   }
 ];
 
