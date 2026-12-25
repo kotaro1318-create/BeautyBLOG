@@ -1989,6 +1989,17 @@ const ARTICLES = [
       { label: "『美容皮膚Q&A』(川田暁 編著)" },
       { label: "『あたらしい美容皮膚科学』(日本美容皮膚科学会 編)" }
     ]
+  },
+  {
+    title: "美容医療で急拡大する「エクソソーム」、実はFDA承認済みの製品はまだゼロという話",
+    date: "2026-12-25",
+    conclusion: "再生医療の切り札として美容クリニックで急速に広がっている「エクソソーム」施術ですが、2026年時点で米国食品医薬品局(FDA)が承認した製品は一つもなく、専門家は未承認の注射によるリスクに警鐘を鳴らしています。",
+    body: "美容医療の分野で、ここ数年で一気に耳にするようになったのが「エクソソーム」という言葉。細胞が外に放出するごく小さな粒で、成長因子やRNAなど細胞同士の情報伝達に関わる物質を含んでいるとされ、肌の弾力やハリ、毛髪の成長を促す「再生医療」として、注射や美容液の形で提供するクリニックが増えています。学術誌Cell Stem Cellに2026年12月に発表されたカリフォルニア大学アーバイン校の調査によると、2026年3月時点で米国の355の事業者が587のクリニックでエクソソーム治療を宣伝しており、価格は300ドルから15,000ドルまで幅があったそうです。ただ見落とせないのが、FDAがこれまでエクソソーム製品を一つも承認していないという事実。2019年には汚染された注射による感染症の報告を受けて注意喚起を行い、2025年5月にも未承認の新薬として扱われる注射製品を販売していた事業者へ警告書を出しています。皮膚科領域の学会でも、無許可の施設で注射を受けた後に肉芽腫ができた症例が報告されており、「再生医療」という響きの新しさと、安全性の裏付けの薄さにはまだ大きなギャップがありそうです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:エクソソームをめぐる米国の動き</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>年</th><th>出来事</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>2019年</td><td>汚染されたエクソソーム注射による感染症を受け、FDAが注意喚起</td></tr>\n              <tr><td>2020年</td><td>消費者向けに「承認済みのエクソソーム製品はない」と改めて周知</td></tr>\n              <tr><td>2025年5月</td><td>未承認の新薬として扱われる注射製品の事業者へ警告書</td></tr>\n              <tr><td>2026年3月時点</td><td>355事業者・587クリニックが治療を宣伝(UCアーバイン校調査)</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:FDA Warning Letter(Supreme Rejuvenation LLC, 2025年5月5日)ほか</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:知っておきたい数字</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">0件</span>\n            <span class=\"stat-label\">FDAが承認したエクソソーム製品の数(2026年時点)</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">587か所</span>\n            <span class=\"stat-label\">治療を宣伝する米国内クリニックの数(2026年3月時点)</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">300〜15,000ドル</span>\n            <span class=\"stat-label\">施術価格の幅(事業者により大きな差)</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:Healio「Unapproved injectable exosomes pose difficult-to-treat risks」</p>\n      </div>\n    ",
+    sources: [
+      { label: "FDA Warning Letter: Supreme Rejuvenation LLC (MARCS-CMS 700749, May 5, 2025)", url: "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supreme-rejuvenation-llc-700749-05052025" },
+      { label: "Healio「Unapproved injectable exosomes pose difficult-to-treat risks」", url: "https://www.healio.com/news/dermatology/20261120/unapproved-injectable-exosomes-pose-difficulttotreat-risks" }
+    ]
   }
 ];
 
