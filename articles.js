@@ -2000,6 +2000,17 @@ const ARTICLES = [
       { label: "FDA Warning Letter: Supreme Rejuvenation LLC (MARCS-CMS 700749, May 5, 2025)", url: "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supreme-rejuvenation-llc-700749-05052025" },
       { label: "Healio「Unapproved injectable exosomes pose difficult-to-treat risks」", url: "https://www.healio.com/news/dermatology/20261120/unapproved-injectable-exosomes-pose-difficulttotreat-risks" }
     ]
+  },
+  {
+    title: "「ノンコメドジェニック」表示、実は6人×4週間のテストで決まるという話",
+    date: "2026-12-26",
+    conclusion: "「ノンコメドジェニック」は少人数・短期間の試験をクリアした化粧品の目印であって、「このコスメなら絶対にニキビができない」という保証ではありません。",
+    body: "ニキビが気になるとき、パッケージの「ノンコメドジェニック」の文字を頼りに化粧品を選んだ経験がある方は多いのではないでしょうか。これは「ニキビができにくいと確認された」ことを示す表示ですが、実は判定の方法まで知っている人は少ないかもしれません。国内で行われるコメドジェニック試験は、20〜45歳の6人程度の肌にパッチテスターを4週間ほど貼り続け、医師が目で見て確認するだけでなく、毛包の一部を生検して「微小面皰」という肉眼では見えないニキビの芽がどれくらいできているかまで調べるという、意外と本格的な仕組みだそうです。この基準をクリアした製品だけが「ノンコメドジェニック」を名乗れます。一方で、毛穴を詰まらせやすいとされる成分(ステアリン酸イソセチルやラウリル硫酸ナトリウム、オレイン酸、ココナッツ油など)が配合されていても、試験の結果次第では表示できてしまうこともあるのだとか。表示はあくまで一つの目安として受け止めつつ、使い続けて自分の肌に合うかどうかも、あわせて見ていきたいところです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:国内のコメドジェニック試験の流れ(目安)</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>項目</th><th>内容</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>対象者</td><td>20〜45歳の健常な肌の人、6人程度</td></tr>\n              <tr><td>方法</td><td>パッチテスターで該当部位に4週間、閉鎖貼付</td></tr>\n              <tr><td>判定1</td><td>医師による肉眼での視診(赤み・吹き出物の有無)</td></tr>\n              <tr><td>判定2</td><td>毛包部の生検で「微小面皰」の形成率を確認</td></tr>\n              <tr><td>表示条件</td><td>一定の基準を満たした製品のみ「ノンコメドジェニック」と表示可</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『やさしく伝えるスキンケア実践ガイド』(野村有子・西本周平)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:毛穴を詰まらせやすいとされる代表的な成分</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">ステアリン酸イソセチル</span>\n            <span class=\"stat-label\">エモリエント剤として使われることがある油性成分</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">ラウリル硫酸ナトリウム</span>\n            <span class=\"stat-label\">洗浄剤・界面活性剤として配合されることがある成分</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">オレイン酸・ココナッツ油</span>\n            <span class=\"stat-label\">保湿目的で使われることがある油分</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『コスメの教科書』(日本化粧品検定協会)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『やさしく伝えるスキンケア実践ガイド』(野村有子・西本周平)" },
+      { label: "『コスメの教科書』(日本化粧品検定協会)" }
+    ]
   }
 ];
 
