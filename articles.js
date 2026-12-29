@@ -2033,6 +2033,17 @@ const ARTICLES = [
       { label: "『美容皮膚Q&A』(川田暁)" },
       { label: "『コスメの教科書』(日本化粧品検定協会)" }
     ]
+  },
+  {
+    title: "レチノールの代わりに「バクチオール」?44人の試験で見えてきたこと",
+    date: "2026-12-29",
+    conclusion: "バクチオールは小規模な臨床試験でレチノールとほぼ同等の効果を示しつつ刺激は少ない傾向が報告されていますが、検証の規模はまだ大きくないようです。",
+    body: "「レチノールは効くと聞くけど、肌がヒリヒリするから続けられない」という悩みに応える成分として近年注目されているのが、インドなどに自生するマメ科植物の種子から採れる「バクチオール」です。2019年に発表されたランダム化二重盲検試験では、光老化が気になる44人を対象に、0.5%濃度のバクチオールクリームを1日2回塗るグループと、0.5%濃度のレチノールクリームを1日1回塗るグループを12週間比較しました。結果、小じわの面積・色素沈着のいずれも両グループでほぼ同じくらい改善し、統計的な差は見られなかったそうです。違いが出たのは刺激感のほうで、レチノール使用者では皮むけやヒリつきの報告がより多く、バクチオールのほうが続けやすい傾向がみられたといいます。ただしHarvard Health Publishingの解説によれば、この試験は参加者44人のうち7人が途中で脱落しており、決して大規模な検証ではないとのこと。「植物由来だから肌に優しい」と単純に捉えるのではなく、あくまで小規模試験で得られた結果として、冷静に受け止めておきたいところです。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:バクチオールとレチノール、12週間試験での比較</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>項目</th><th>バクチオール(0.5%・1日2回)</th><th>レチノール(0.5%・1日1回)</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>小じわ・色素沈着の改善</td><td>改善あり</td><td>改善あり(両者に有意差なし)</td></tr>\n              <tr><td>皮むけ・ヒリつきの報告</td><td>少なめ</td><td>多め</td></tr>\n              <tr><td>由来</td><td>植物(マメ科の種子)由来</td><td>ビタミンA誘導体</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:PubMed「Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing」</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:この試験にまつわる数字</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">44人</span>\n            <span class=\"stat-label\">試験に参加した人数</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">12週間</span>\n            <span class=\"stat-label\">比較に用いられた使用期間</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">7人脱落</span>\n            <span class=\"stat-label\">44人のうち試験を完遂できなかった人数</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:Harvard Health Publishing「Bakuchiol: Does it make skin look younger?」</p>\n      </div>\n    ",
+    sources: [
+      { label: "PubMed「Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing」", url: "https://pubmed.ncbi.nlm.nih.gov/29947134/" },
+      { label: "Harvard Health Publishing「Bakuchiol: Does it make skin look younger?」", url: "https://www.health.harvard.edu/skin-care/bakuchiol-does-it-make-skin-look-younger" }
+    ]
   }
 ];
 
