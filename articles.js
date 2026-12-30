@@ -2044,6 +2044,17 @@ const ARTICLES = [
       { label: "PubMed「Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing」", url: "https://pubmed.ncbi.nlm.nih.gov/29947134/" },
       { label: "Harvard Health Publishing「Bakuchiol: Does it make skin look younger?」", url: "https://www.health.harvard.edu/skin-care/bakuchiol-does-it-make-skin-look-younger" }
     ]
+  },
+  {
+    title: "肌の菌、実は敵じゃない。「マイクロバイオーム美容」の最新研究と急拡大する市場",
+    date: "2026-12-30",
+    conclusion: "肌表面にすむ常在菌のバランスを整えるマイクロバイオーム美容が研究・市場の両面で広がっており、2025年には同じ菌種でも株によって肌への働きが異なることを示す研究報告も出ています。",
+    body: "「肌は清潔第一」というイメージとは裏腹に、近年の美容皮膚科学では肌表面にすむ微生物の集まり、いわゆる「マイクロバイオーム(常在菌叢)」を適度に保つ発想が注目されています。肌にはアクネ菌などの常在菌が棲みついており、皮脂を栄養にして肌表面を弱酸性に保ち、外から来る菌の増殖を抑える門番のような役割を担っていると考えられています。2025年8月には資生堂が、東京大学医科学研究所との共同研究として興味深い報告を出しました。敏感肌の人の肌には、別の常在菌である表皮ブドウ球菌の増殖を妨げてしまう特殊な株のアクネ菌が多いというのです。従来より解析範囲を広げた「全ゲノムショットガン解析」という手法で分かったそうで、研究チームはこの株だけを選んで抑えられる微生物由来の発酵エキスも見つけ、特許出願中とのことです。同じ「アクネ菌」という名前でも、株によって肌への働きかけが真逆になりうるという点は、「菌=一律に良い・悪い」と単純化できないことを示していて興味深いところです。市場面でも、マイクロバイオームをうたうスキンケア製品は世界的に拡大しており、ある調査会社の推計では2025年の市場規模は約4.7億ドル、2030年代半ばにかけて年率10%台の成長が続くと見込まれています。洗浄力の強すぎる洗顔料や過度な除菌は、かえって常在菌のバランスを崩してしまう可能性もあるとされ、「とにかく殺菌」から「菌ごと整える」への発想転換が、これから一段と広がっていくのかもしれません。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:肌の常在菌をめぐる2025年の新しい視点</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>視点</th><th>内容</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>常在菌の基本的な役割</td><td>皮脂を栄養に肌表面を弱酸性に保ち、外来菌の増殖を抑える</td></tr>\n              <tr><td>2025年8月の発見</td><td>敏感肌には表皮ブドウ球菌の増殖を妨げる特殊株のアクネ菌が多い</td></tr>\n              <tr><td>対策の方向性</td><td>その株だけを選んで抑える微生物由来エキスを特定(特許出願中)</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:資生堂 ニュースリリース(2025年8月20日)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:マイクロバイオームスキンケア市場の推計</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">約4.7億ドル</span>\n            <span class=\"stat-label\">2025年の世界市場規模の推計値</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">年率10%台</span>\n            <span class=\"stat-label\">2030年代半ばにかけて見込まれる成長率(CAGR)の目安</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">2024年8月</span>\n            <span class=\"stat-label\">今回の研究成果の一部が日本細菌学会総会で発表された時期</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:Grand View Research「Microbiome Skincare Market Report」</p>\n      </div>\n    ",
+    sources: [
+      { label: "資生堂 ニュースリリース「敏感肌には表皮ブドウ球菌の生育を阻害する特殊なアクネ菌が多いことを発見」(2025年8月20日)", url: "https://corp.shiseido.com/jp/news/detail.html?n=00000000004049" },
+      { label: "Grand View Research「Microbiome Skincare Market Size, Share & Trends Analysis Report」", url: "https://www.grandviewresearch.com/industry-analysis/microbiome-skincare-market-report" }
+    ]
   }
 ];
 
