@@ -2055,6 +2055,17 @@ const ARTICLES = [
       { label: "資生堂 ニュースリリース「敏感肌には表皮ブドウ球菌の生育を阻害する特殊なアクネ菌が多いことを発見」(2025年8月20日)", url: "https://corp.shiseido.com/jp/news/detail.html?n=00000000004049" },
       { label: "Grand View Research「Microbiome Skincare Market Size, Share & Trends Analysis Report」", url: "https://www.grandviewresearch.com/industry-analysis/microbiome-skincare-market-report" }
     ]
+  },
+  {
+    title: "ボディクリームは全身同じ量でOK?部位で変わる「皮脂レベル」という数字",
+    date: "2026-12-31",
+    conclusion: "皮膚の皮脂量は部位によって大きく異なるため、皮脂が少ない腕・脚や角層の厚い肘・膝・かかとには多め、皮脂が多い胸元・背中には少なめと、ボディクリームも塗る量にメリハリをつけるとよいとされています。",
+    body: "お風呂上がり、ボディクリームを顔と同じ感覚で全身に「ひと塗り」していませんか。実は肌の皮脂量は部位によってかなり差があることが分かっています。皮膚表面の皮脂量を数値化したデータでは、額が最も多く(1平方センチあたり平均212μg、範囲は97〜340μgとされる)、体の中では前胸部・背部がそれに続き、上腕、鼠径部、下肢の順に少なくなっていくと報告されています。皮脂は肌の表面をおおって水分の蒸発を防ぐ「天然のフタ」のような役割も持つため、皮脂が少ない部位ほど乾燥しやすい理屈になります。だからこそボディクリームも全身一律ではなく、皮脂が多い胸元や背中はやや少なめ、皮脂が少なく乾燥しやすい腕や脚、さらに角層が厚くカサつきやすい肘・膝・かかとには多めに重ねづけする、というメリハリが効率的とされています。特にかかとはひと塗りで済ませず、気になる日は重ねて塗ってもよいかもしれません。また背中ニキビがある人は、ゴシゴシこすらず洗浄力の高い石けんでやさしく洗うことも悪化を防ぐポイントだそうです。お風呂では「髪→顔→体」の順で洗うと、シャンプーやトリートメントのすすぎ残しによる体の肌荒れも防ぎやすくなるといわれています。場所ごとに量を変えるだけで、乾燥の仕上がりが変わってくるかもしれません。",
+    visual: "\n      <div class=\"viz\">\n        <p class=\"viz-title\">表:部位別 皮脂レベルの多い順</p>\n        <div class=\"viz-table-wrap\">\n          <table class=\"viz-table\">\n            <thead>\n              <tr><th>順位</th><th>部位</th><th>目安</th></tr>\n            </thead>\n            <tbody>\n              <tr><td>1</td><td>額(顔)</td><td>もっとも多い(平均212μg/cm²)</td></tr>\n              <tr><td>2</td><td>前胸部</td><td>多め</td></tr>\n              <tr><td>3</td><td>背部</td><td>多め</td></tr>\n              <tr><td>4</td><td>上腕</td><td>やや少なめ</td></tr>\n              <tr><td>5</td><td>鼠径部(脚のつけ根)</td><td>少なめ</td></tr>\n              <tr><td>6</td><td>下肢(すね・太ももなど)</td><td>もっとも少ない</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <p class=\"viz-note\">出典:『美容のヒフ科学』(安田利顕)</p>\n      </div>\n      <div class=\"viz\">\n        <p class=\"viz-title\">図:知っておきたいポイント</p>\n        <div class=\"viz-stats\">\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">平均212μg/cm²</span>\n            <span class=\"stat-label\">皮脂レベルが最も高いとされる額の皮脂量の目安</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">体幹は少なめ・腕脚は多め</span>\n            <span class=\"stat-label\">ボディクリームを塗る量の目安とされる使い分け</span>\n          </div>\n          <div class=\"stat-tile\">\n            <span class=\"stat-value\">肘・膝・かかと</span>\n            <span class=\"stat-label\">角層が厚くカサつきやすいため重ねづけが向くとされる部位</span>\n          </div>\n        </div>\n        <p class=\"viz-note\">出典:『コスメの教科書』(日本化粧品検定協会)</p>\n      </div>\n    ",
+    sources: [
+      { label: "『美容のヒフ科学』(安田利顕)" },
+      { label: "『コスメの教科書』(日本化粧品検定協会)" }
+    ]
   }
 ];
 
